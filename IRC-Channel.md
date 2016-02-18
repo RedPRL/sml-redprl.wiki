@@ -1,0 +1,1 @@
+JonPRL developers usually hang out in the `#jonprl` IRC channel on Freenode.
