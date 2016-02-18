@@ -1,0 +1,2 @@
+- Server interface to the elaborator, to be used by interactive frontends
+- Rich web interface to Red JonPRL
