@@ -1,5 +1,6 @@
 - Server interface to the elaborator, to be used by interactive frontends
 - Rich web interface to Red JonPRL
 - Rich, interactive Emacs mode
+- Better parser, with support for infix operators, application-by-adjacency & parenthesization
 - Structure editor for proofs
 - Add support for Bar Induction
