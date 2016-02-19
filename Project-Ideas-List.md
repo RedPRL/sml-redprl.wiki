@@ -4,3 +4,4 @@
 - Better parser, with support for infix operators, application-by-adjacency & parenthesization
 - Structure editor for proofs
 - Add support for Bar Induction
+- Term evaluator using an abstract machine
