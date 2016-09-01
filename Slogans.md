@@ -1,0 +1,7 @@
+Some good RedPRL slogans, in no particular order; putting these here so I don't forget.
+
++ *Decisively Smash The Formalist Clique!*
++ *We Can Prove It!*
++ *Promote Marxist-Leninist Type Theory And Uphold Cubical Thought!*
++ *Long Live The Anti-Realist Struggle Against American Empiricism!*
++ *Open-Source Contributors Are The Shock Troops Of The Revolution!*
