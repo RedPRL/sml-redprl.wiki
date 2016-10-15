@@ -6,3 +6,4 @@ Some good RedPRL slogans, in no particular order; putting these here so I don't 
 + *Long Live The Anti-Realist Struggle Against American Empiricism!*
 + *Open-Source Contributors Are The Shock Troops Of The Revolution!*
 + *We shall now proceed to construct the cubical order!* — Vladimir "Kan" Lenin
++ *Cubical Thought Is The Never-Setting Sun!*
