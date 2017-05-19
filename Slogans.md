@@ -7,3 +7,4 @@ Some good RedPRL slogans, in no particular order; putting these here so I don't 
 + *Open-Source Contributors Are The Shock Troops Of The Revolution!*
 + *We shall now proceed to construct the cubical order!* — Vladimir "Kan" Lenin
 + *Cubical Thought Is The Never-Setting Sun!*
++ *Better An `hcom` Than A Leftcom!*
