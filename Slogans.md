@@ -8,3 +8,4 @@ Some good RedPRL slogans, in no particular order; putting these here so I don't 
 + *We shall now proceed to construct the cubical order!* — Vladimir "Kan" Lenin
 + *Cubical Thought Is The Never-Setting Sun!*
 + *Better an `hcom` than a Leftcom!*
++ *Continuously Attack The Dogmato-Revisionist Superstructure!* 
